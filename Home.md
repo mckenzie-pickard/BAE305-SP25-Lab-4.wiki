@@ -27,6 +27,45 @@ Welcome to the BAE305-SP25-Lab-4 wiki!
 
 # Results
 
+Table 1. Resistor and Capacitor Values
+| Type of Resistors and Capacitors | Assumed Values | Measured Values | 
+| :--: | :--: | :--: |
+| Brown, Black, Red, Gold | 1 kΩ | 0.984 kΩ |
+| Yellow, Purple, Red, Gold | 4.7 kΩ | 4.634 kΩ |
+| Gray, Red, Red, Gold | 8.2 kΩ | 8.17 kΩ |
+| Blue, Gray, Orange, Gold | 68 kΩ | 66.7 kΩ |
+| Blue, Gray, Orange, Gold | 68 kΩ | 67 kΩ | 
+| Brown, Green, Yellow, Gold | 150 kΩ | 147.8 kΩ |
+| Red, Purple, Yellow, Gold | 270 kΩ | 268 kΩ | 
+| Orange, Orange, Yellow, Gold | 330 kΩ | 328.6 kΩ |
+| Brown, Green, Green, Gold | 1.5 MΩ | 1.508 MΩ |
+| 22J | 1 nF | 1 nF |
+| 102 KCL | 100 nF | 101 nF |
+
+Image 1. Inverting Op Amp Circuit Graph
+
+<img src="https://github.com/user-attachments/assets/b9f5d8b5-0886-46b5-9046-d98dcd21d53f" width="500" height="300">
+
+Table 2. Values for the Figure 2 Graph
+
+|Vi (V) | Vo (V) |
+|:--:|:--:|
+| -15 | 14.25 | 
+| -14 | 14.07|
+|-12|12.05|
+|-5|5.047|
+| 0 | 0 |
+| 5 | -5.025 | 
+| 12 | -12.02 | 
+| 14 | -13.64 | 
+| 15 | -13.64 |
+
+Table 3. Gains in the Second and Third Circuit
+| Circuit Type | Gain | 
+|:--:|:--:|
+| Circuit 2 | 40 |
+| Circuit 3 | 1490 | 
+
 # Discussion
 ## Part 1-Limits of Op Amps
 ### Discussion Question A
