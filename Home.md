@@ -60,11 +60,11 @@ Table 2. Values for the Figure 2 Graph
 | 14 | -13.64 | 
 | 15 | -13.64 |
 
-Table 3. Gains in the Second and Third Circuit
+Table 3. Gains in the Moderate and High Gain Op Amp Circuit
 | Circuit Type | Gain | 
 |:--:|:--:|
-| Circuit 2 | 40 |
-| Circuit 3 | 1490 | 
+| Moderate Gain | 40 |
+| High Gain | 1490 | 
 
 # Discussion
 ## Part 1-Limits of Op Amps
