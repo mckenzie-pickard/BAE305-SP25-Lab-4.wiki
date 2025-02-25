@@ -30,7 +30,8 @@ Figure 1. Inverting op amp circuit
 * Build the circuit as shown in Figure 1. 
 * When placing the amplifier, make sure that the semicircle on the top is facing upwards. When reading it, the pins are read 1-4 from the top left pin to the bottom left pin, and then the pins 5-8 are read from the bottom right to the top right pin. 
 * When attaching the two DC power supplies, make sure that one of the power supplies uses +15V and ground while the other power supply utilizes the -15V and ground.
-* Collect data points for the Vi vs Vo graph using at least 9 Vi values as the independent variable (Table 2). Create a graph as scatter points around a line for the expected gain (Figure 4). 
+* Collect data points for the Vi vs Vo graph using at least 9 Vi values as the independent variable (Table 2). The Vi values should cover the full range from negative to positive saturation. 
+* Create a graph using the data points as scatter points around a line for the expected gain (Figure 4). 
 
 Figure 2. Moderate gain inverting op amp circuit
 
@@ -55,6 +56,13 @@ Figure 3. High-gain inverting op amp circuit
 * Oscilloscope
 
 ## Test Procedures
+### Part 1-Limits of Op Amps
+* Use the DMM to measure the actual values for the resistors and capacitors. 
+* Before turning on the DC Power supplies, make sure the circuits are built correctly, if built incorrectly, you could short circuit or burn out the amplifier. In figure one, when measuring for Vo, if you are getting the same number, then you need to replace the amplifier with a new one as you might have burned it out. 
+* Connect the voltage divider to the power supplies and adjust the potentiometer to change the input voltage (Vi).
+* The potentiometer will need to be adjusted with a small screwdriver.
+* Figure 2, when using the oscilloscope, you might need to change the values on the function generator to see the sine waves properly. When you stabilize both Vo and Vi waves, then you can measure for gain = Vo/Vi. 
+
 
 # Results
 
