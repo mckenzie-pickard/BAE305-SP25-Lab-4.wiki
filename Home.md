@@ -113,7 +113,10 @@ Furthermore, when we calculate the theoretical gain of the high gain op amp circ
 
 ### Discussion Question B
 * Comment on the limits of op-amp circuits with respect to maximum output voltage.
-As we can see from the above calculations, our output voltage is very much limited by the applied voltage across the power rails of the op amp. In our case, this was ±15V. We can see that while the theoretical gain for the high gain op amp circuit was 1524.29, which would yield a theoretical output voltage of 
+As we can see from the above calculations, our output voltage is very much limited by the applied voltage across the power rails of the op amp. In our case, this was ±15V. We can see that while the theoretical gain for the high gain op amp circuit was 1524.29, yielding a theoretical output voltage of approximately 15.1V, our actual measured output voltage was only 14.8V.
+
+This clearly illustrates the limits of op amps and how exceeding their saturation range essentially cuts the theoretical voltage back to at or within the closest voltage applied to the power rails (in this case approximately +15V).
+
 ### Discussion Question C
 * Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the
 negative voltage performance?
