@@ -110,8 +110,7 @@ Table 3. Gains in the Moderate and High Gain Op Amp Circuit
 
 # Discussion
 ## Part 1-Limits of Op Amps
-### Discussion Question A: Compare the performance of each amplifier circuit to its expected theoretical performance with
-regard to gain.
+### Discussion Question A: Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
 
 All values for the following calculations are taken from Table 1 and Table 3:
 
