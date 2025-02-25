@@ -22,14 +22,28 @@ In order to compare the theoretical and experimental results, we had to measure 
 
 # Assembly Procedure
 * Before building the circuit shown in Figure 1, measure the resistor and capacitor values needed in the lab (Table 1).
-* Build the circuit as shown in Figure 1. This circuit represents the inverting op amp.
+
+Figure 1. Inverting op amp circuit
+
+<img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab-4/blob/main/IMG_3578.jpg?raw=true" width="500" height="350">
+
+* Build the circuit as shown in Figure 1. 
 * When placing the amplifier, make sure that the semicircle on the top is facing upwards. When reading it, the pins are read 1-4 from the top left pin to the bottom left pin, and then the pins 5-8 are read from the bottom right to the top right pin. 
 * When attaching the two DC power supplies, make sure that one of the power supplies uses +15V and ground while the other power supply utilizes the -15V and ground.
 * Collect data points for the Vi vs Vo graph using at least 9 Vi values as the independent variable. Create a graph as scatter points around a line for the expected gain (Figure 4). 
+
+Figure 2. Moderate gain inverting op amp circuit
+
+
+
 * To build the next circuit (Figure 2), take out the potentiometer and replace the 68 kΩ resistor that's in series with the amplifier with 8.2 kΩ. Replace the other 68 kΩ resistor that's parallel with the amplifier with 330 kΩ.
 * Set up the FG to 100 mV and 2 kHz and connect it to the Vi. Use the oscilloscope to plot Vi in channel 1 and Vo in channel 2. 
-* Calculate the gain of the circuit (Table 3). This circuit represents the moderate gain inverting op amp. 
-* Build Figure 3. When building, just replace the 8.2 kΩ and 330 kΩ resistors with 1kΩ and 1.5 MΩ resistors, respectively. This circuit represents the high-gain inverting op amp.
+* Calculate the gain of the circuit (Table 3).  
+
+Figure 3. High-gain inverting op amp circuit
+
+
+* Build Figure 3. When building, just replace the 8.2 kΩ and 330 kΩ resistors with 1kΩ and 1.5 MΩ resistors, respectively. 
 * Set the FG to 10 mV and 2 kHz and connect it to the Vi. Use the oscilloscope to plot Vi in channel 1 and Vo in channel 2. 
 * Calculate the gain of the circuit and record the data (Table 3).
 
