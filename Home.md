@@ -10,7 +10,7 @@ Welcome to the BAE305-SP25-Lab-4 wiki!
 
 The goal of the lab was to explore the functionality and limitations of operational amplifiers (op amps) by building and analyzing different amplifier and signal conditioning circuits. The lab focused on using the LM741 op amp to build inverting amps, voltage followers, and integration and differentiation circuits, assessing their performance characteristics using the lab equipment. Throughout the exercises, circuits with different gain levels were constructed and tested using various lab equipment such as an oscilloscope, function generator, and a Digital Multimeter. 
 
-In order to compare the theoretical and experimental results, we had to measure the gain and frequency responses. Based on the outcomes, they helped us get a better understanding of how different circuits modify the operation and practical constraints of an Op Amp and the performance limitations of the devices through the output voltage and frequency response behavior. 
+In order to compare the theoretical and experimental results, we had to measure the gain and frequency responses. Based on the outcomes, they helped us get a better understanding of how different circuits modify the operation and practical constraints of an Op Amp and the performance limitations of the devices through the output voltage and frequency response behavior. In the lab, we got through the first three circuits, only completing part 1.
 
 ## Materials
 * Resistors (1 kΩ, 4.7 kΩ, 8.2 kΩ, 22 kΩ, two 68 kΩ, 220 kΩ, 330 kΩ, 1.5 MΩ)
