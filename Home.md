@@ -30,7 +30,7 @@ Figure 1. Inverting op amp circuit
 * Build the circuit as shown in Figure 1. 
 * When placing the amplifier, make sure that the semicircle on the top is facing upwards. When reading it, the pins are read 1-4 from the top left pin to the bottom left pin, and then the pins 5-8 are read from the bottom right to the top right pin. 
 * When attaching the two DC power supplies, make sure that one of the power supplies uses +15V and ground while the other power supply utilizes the -15V and ground.
-* Collect data points for the Vi vs Vo graph using at least 9 Vi values as the independent variable. Create a graph as scatter points around a line for the expected gain (Figure 4). 
+* Collect data points for the Vi vs Vo graph using at least 9 Vi values as the independent variable (Table 2). Create a graph as scatter points around a line for the expected gain (Figure 4). 
 
 Figure 2. Moderate gain inverting op amp circuit
 
