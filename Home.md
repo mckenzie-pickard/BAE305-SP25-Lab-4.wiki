@@ -83,9 +83,8 @@ Table 1. Resistor and Capacitor Values
 
 Figure 4. Inverting Op Amp Circuit Graph
 
-<img src="https://github.com/user-attachments/assets/b9f5d8b5-0886-46b5-9046-d98dcd21d53f" width="500" height="300">
-https://github.com/mckenzie-pickard/BAE305-SP25-Lab-4/blob/main/Gain%20vs%20Input%20Voltage.png
 <img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab-4/blob/main/Gain%20vs%20Input%20Voltage.png" width="500" height="300">
+
 Table 2. Values for the Figure 2 Graph
 
 |Vi (V) | Vo (V) |
