@@ -25,7 +25,7 @@ In order to compare the theoretical and experimental results, we had to measure 
 
 Figure 1. Inverting op amp circuit
 
-<img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab-4/blob/main/IMG_3578.jpg?raw=true" width="500" height="350">
+<img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab-4/blob/main/IMG_3578.jpg?raw=true" width="500" height="340">
 
 * Build the circuit as shown in Figure 1. 
 * When placing the amplifier, make sure that the semicircle on the top is facing upwards. When reading it, the pins are read 1-4 from the top left pin to the bottom left pin, and then the pins 5-8 are read from the bottom right to the top right pin. 
@@ -34,7 +34,7 @@ Figure 1. Inverting op amp circuit
 
 Figure 2. Moderate gain inverting op amp circuit
 
-
+<img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab-4/blob/main/IMG_3582.jpg?raw=true" width="500" height="325">
 
 * To build the next circuit (Figure 2), take out the potentiometer and replace the 68 kΩ resistor that's in series with the amplifier with 8.2 kΩ. Replace the other 68 kΩ resistor that's parallel with the amplifier with 330 kΩ.
 * Set up the FG to 100 mV and 2 kHz and connect it to the Vi. Use the oscilloscope to plot Vi in channel 1 and Vo in channel 2. 
@@ -42,7 +42,7 @@ Figure 2. Moderate gain inverting op amp circuit
 
 Figure 3. High-gain inverting op amp circuit
 
-<img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab-4/blob/main/IMG_3580.jpg?raw=true" width="500" height="350">
+<img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab-4/blob/main/IMG_3580.jpg?raw=true" width="500" height="340">
 
 * Build Figure 3. When building, just replace the 8.2 kΩ and 330 kΩ resistors with 1kΩ and 1.5 MΩ resistors, respectively. 
 * Set the FG to 10 mV and 2 kHz and connect it to the Vi. Use the oscilloscope to plot Vi in channel 1 and Vo in channel 2. 
