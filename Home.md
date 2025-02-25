@@ -10,7 +10,9 @@ Welcome to the BAE305-SP25-Lab-4 wiki!
 
 The goal of the lab was to explore the functionality and limitations of operational amplifiers (op amps) by building and analyzing different amplifier and signal conditioning circuits. The lab focused on using the LM741 op amp to build inverting amps, voltage followers, and integration and differentiation circuits, assessing their performance characteristics using the lab equipment. Throughout the exercises, circuits with different gain levels were constructed and tested using various lab equipment such as an oscilloscope, function generator, and a Digital Multimeter. 
 
-In order to compare the theoretical and experimental results, we had to measure the gain and frequency responses. Based on the outcomes, they helped us get a better understanding of how different circuits modify the operation and practical constraints of an Op Amp and the performance limitations of the devices through the output voltage and frequency response behavior. In the lab, we got through the first three circuits, only completing part 1.
+In order to compare the theoretical and experimental results, we had to measure the gain and frequency responses. Based on the outcomes, they helped us get a better understanding of how different circuits modify the operation and practical constraints of an Op Amp and the performance limitations of the devices through the output voltage and frequency response behavior. 
+
+In the lab, we got through the first three circuits, only completing part 1. Unfortunately, we did not have enough time to investigate the characteristics of the circuits of Part 2.
 
 ## Materials
 * Resistors (1 kΩ, 4.7 kΩ, 8.2 kΩ, 22 kΩ, two 68 kΩ, 220 kΩ, 330 kΩ, 1.5 MΩ)
@@ -142,3 +144,5 @@ Key takeaways from the lab include the following:
 * Performance Symmetry: Another interesting and useful takeaway was the lack of symmetry that the LM741 provided when the applied voltage varied from positive 15V to negative 15V. This highlights another limitation of op amps in practical circuits. There was a noticeable deviation from the "symmetrical" values, which would be important for the functionality of the overall circuit system. Although our deviation was only about 4.47%, it would be interesting to see how this deviation might change if we increased the voltage range to ±30V or even more (assuming the LM741 could handle such voltage levels).
 
 In summary, this lab provided practical insights into the real and theoretical characteristics of op amps. These principles are very important to use these tools effectively in practical circuits and signal processing applications. The key takeways from this lab will certainly prove useful as we begin the process of designing and building our circuits in the projects we take on during this course's project.
+
+Unfortunately, we were unable to complete the second part of this lab. Therefore, we only included the assembly procedure for what we accomplished so that anyone can replicate and verify our results. With more time, we would have liked to complete this second part and see if the principles taken from Part 1 applied in the op amp configurations found in Part 2.
