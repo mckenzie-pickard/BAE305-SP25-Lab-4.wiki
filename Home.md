@@ -19,7 +19,7 @@ In the lab, we got through the first three circuits, only completing part 1. Unf
 * Capacitors (1nF and 100 nF)
 * An LM741 Op Amp
 * A 10 kΩ trimmer potentiometer
-* Bread Board
+* Breadboard
 * Two DC Power Supplies
 
 # Assembly Procedure
@@ -60,7 +60,7 @@ Figure 3. High-gain inverting op amp circuit
 ## Test Procedures
 ### Part 1-Limits of Op Amps
 * Use the DMM to measure the actual values for the resistors and capacitors. 
-* Before turning on the DC Power supplies, make sure the circuits are built correctly, if built incorrectly, you could short circuit or burn out the amplifier. In figure one, when measuring for Vo, if you are getting the same number, then you need to replace the amplifier with a new one as you might have burned it out. 
+* Before turning on the DC Power supplies, make sure the circuits are built correctly. If built incorrectly, you could potentially short-circuit or burn out the amplifier. In Figure 1, when measuring the output voltage (Vo), if you are getting the same value for the input and output, then you need to replace the operational amplifier with a new one as you might have burned it out. 
 * Connect the voltage divider to the power supplies and adjust the potentiometer to change the input voltage (Vi).
 * The potentiometer will need to be adjusted with a small screwdriver.
 * Figure 2, when using the oscilloscope, you might need to change the values on the function generator to see the sine waves properly. When you stabilize both Vo and Vi waves, then you can measure for gain = Vo/Vi. 
@@ -119,12 +119,12 @@ Both the moderate gain and the high gain circuits were assembled in the format o
 
 Gain = R2/R1 = Vout/Vin
 
-For the moderate gain circuit, the values of R2 and R1 (when measured with the Fluke Multimeter) were 328.6kΩ and 8.17kΩ, respectively. This yields a theoretical gain of 40.22. When we compare that to the voltage values measured by the oscilloscope, we get a similar result. The input and output voltage peaks measured by the oscilloscope were 2V and 0.05V respectively. This yields a gain of 40, which is within about 0.5% of the theoretical gain.
+For the moderate gain circuit, the values of R2 and R1 (when measured with the Fluke DMM) were 328.6kΩ and 8.17kΩ, respectively. This yields a theoretical gain of 40.22. When we compare that to the voltage values measured by the oscilloscope, we get a similar result. The input and output voltage peaks measured by the oscilloscope were 2V and 0.05V respectively. This yields a gain of 40, which is within about 0.5% of the theoretical gain.
 
 Furthermore, when we calculate the theoretical gain of the high gain op amp circuit, using the same procedure from above with R2 = 1.508MΩ and R1 = 0.984kΩ, we get a gain of 1524.29. However, when we measured the input voltage (9.9mV) and output voltage (14.8V) from the oscilloscope, we got an actual gain of approximately 1490. This is within about 2.25% of the theoretical gain.
 
 ### Discussion Question B: Comment on the limits of op-amp circuits with respect to maximum output voltage.
-As we can see from the above calculations, our output voltage is very much limited by the applied voltage across the power rails of the op amp. In our case, this was ±15V. We can see that while the theoretical gain for the high gain op amp circuit was 1524.29, yielding a theoretical output voltage of approximately 15.1V, our actual measured output voltage was only 14.8V.
+As we can see from the above calculations, our output voltage is very much limited by the applied voltage across the power supply rails of the op amp. In our case, this was ±15V. We can see that while the theoretical gain for the high gain op amp circuit was 1524.29, yielding a theoretical output voltage of approximately 15.1V, our actual measured output voltage was only 14.8V.
 
 This clearly illustrates the limits of op amps and how exceeding their saturation range essentially cuts the theoretical voltage back to at or within the closest voltage applied to the power rails (in this case approximately +15V).
 
