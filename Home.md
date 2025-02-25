@@ -110,8 +110,10 @@ Gain = R2/R1 = Vout/Vin
 For the moderate gain circuit, the values of R2 and R1 (when measured with the Fluke Multimeter) were 328.6kΩ and 8.17kΩ, respectively. This yields a theoretical gain of 40.22. When we compare that to the voltage values measured by the oscilloscope, we get a similar result. The input and output voltage peaks measured by the oscilloscope were 2V and 0.05V respectively. This yields a gain of 40, which is within about 0.5% of the theoretical gain.
 
 Furthermore, when we calculate the theoretical gain of the high gain op amp circuit, using the same procedure from above with R2 = 1.508MΩ and R1 = 0.984kΩ, we get a gain of 1524.29. However, when we measured the input voltage (9.9mV) and output voltage (14.8V) from the oscilloscope, we got an actual gain of approximately 1490. This is within about 2.25% of the theoretical gain.
+
 ### Discussion Question B
 * Comment on the limits of op-amp circuits with respect to maximum output voltage.
+As we can see from the above calculations, our output voltage is very much limited by the applied voltage across the power rails of the op amp. In our case, this was ±15V. We can see that while the theoretical gain for the high gain op amp circuit was 1524.29, which would yield a theoretical output voltage of 
 ### Discussion Question C
 * Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the
 negative voltage performance?
