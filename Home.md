@@ -87,17 +87,17 @@ Figure 4. Actual and Expected Gain for the Inverting Op Amp Circuit
 
 Table 2. Values for the Figure 2 Graph
 
-|Vi (V) | Vo (V) |
-|:--:|:--:|
-| -15 | 14.25 | 
-| -14 | 14.07|
-|-12|12.05|
-|-5|5.047|
-| 0 | 0 |
-| 5 | -5.025 | 
-| 12 | -12.02 | 
-| 14 | -13.64 | 
-| 15 | -13.64 |
+|Vi (V) | Vo (V) | Actual Gain | Expected Gain |
+|:--:|:--:|:--:|:--:|
+| -15 | 14.25 |-1.0526|-0.9895| 
+| -14 | 14.07|-0.9950|-0.9895|
+|-12|12.05|-0.9959|-0.9895|
+|-5|5.047|-0.9907|-0.9895|
+| 0 | 0 |N/A|-0.9895|
+| 5 | -5.025 |-0.9950|-0.9895|
+| 12 | -12.02 |-0.9983|-0.9895|
+| 14 | -13.64 |-1.0264|-0.9895|
+| 15 | -13.64 |-1.0997|-0.9895|
 
 Table 3. Gains in the Moderate and High Gain Op Amp Circuit
 | Circuit Type | Gain | 
@@ -125,7 +125,8 @@ As we can see from the above calculations, our output voltage is very much limit
 
 This clearly illustrates the limits of op amps and how exceeding their saturation range essentially cuts the theoretical voltage back to at or within the closest voltage applied to the power rails (in this case approximately +15V).
 
-### Discussion Question C: Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the
-negative voltage performance?
+### Discussion Question C: Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?
+
+No, as shown in the graph in Figure 4, or as seen by examination of the data points found in Table 
 
 # Conclusion
