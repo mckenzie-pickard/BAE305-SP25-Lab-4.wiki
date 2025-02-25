@@ -99,6 +99,7 @@ Table 2. Values for the Figure 2 Graph
 | 14 | -13.64 |-1.0264|-0.9895|
 | 15 | -13.64 |-1.0997|-0.9895|
 * _In the above table, the value listed as N/A corresponds to the undefined case of dividing by zero._
+
 Table 3. Gains in the Moderate and High Gain Op Amp Circuit
 | Circuit Type | Gain | 
 |:--:|:--:|
