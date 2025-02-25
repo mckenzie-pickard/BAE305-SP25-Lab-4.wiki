@@ -81,7 +81,7 @@ Table 1. Resistor and Capacitor Values
 | 22J | 1 nF | 1 nF |
 | 102 KCL | 100 nF | 101 nF |
 
-Figure 4. Inverting Op Amp Circuit Graph
+Figure 4. Actual and Expected Gain for the Inverting Op Amp Circuit
 
 <img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab-4/blob/main/Gain%20vs%20Input%20Voltage.png" width="500" height="340">
 
