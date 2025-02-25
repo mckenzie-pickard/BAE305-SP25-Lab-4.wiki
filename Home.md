@@ -107,8 +107,7 @@ Table 3. Gains in the Moderate and High Gain Op Amp Circuit
 
 # Discussion
 ## Part 1-Limits of Op Amps
-### Discussion Question A
-* Compare the performance of each amplifier circuit to its expected theoretical performance with
+### Discussion Question A: Compare the performance of each amplifier circuit to its expected theoretical performance with
 regard to gain.
 
 All values for the following calculations are taken from Table 1 and Table 3:
@@ -121,14 +120,12 @@ For the moderate gain circuit, the values of R2 and R1 (when measured with the F
 
 Furthermore, when we calculate the theoretical gain of the high gain op amp circuit, using the same procedure from above with R2 = 1.508MΩ and R1 = 0.984kΩ, we get a gain of 1524.29. However, when we measured the input voltage (9.9mV) and output voltage (14.8V) from the oscilloscope, we got an actual gain of approximately 1490. This is within about 2.25% of the theoretical gain.
 
-### Discussion Question B
-* Comment on the limits of op-amp circuits with respect to maximum output voltage.
+### Discussion Question B: Comment on the limits of op-amp circuits with respect to maximum output voltage.
 As we can see from the above calculations, our output voltage is very much limited by the applied voltage across the power rails of the op amp. In our case, this was ±15V. We can see that while the theoretical gain for the high gain op amp circuit was 1524.29, yielding a theoretical output voltage of approximately 15.1V, our actual measured output voltage was only 14.8V.
 
 This clearly illustrates the limits of op amps and how exceeding their saturation range essentially cuts the theoretical voltage back to at or within the closest voltage applied to the power rails (in this case approximately +15V).
 
-### Discussion Question C
-* Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the
+### Discussion Question C: Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the
 negative voltage performance?
 
 # Conclusion
