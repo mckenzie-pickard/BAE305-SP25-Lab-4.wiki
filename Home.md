@@ -111,6 +111,8 @@ Table 3. Gains in the Moderate and High Gain Op Amp Circuit
 * Compare the performance of each amplifier circuit to its expected theoretical performance with
 regard to gain.
 
+All values for the following calculations are taken from Table 1 and Table 3:
+
 Both the moderate gain and the high gain circuits were assembled in the format of a typical inverting amplifier circuit. Therefore, we can use the general equation to determine the gain by simply extracting the ratio of the resistors as the factor by which the input voltage is multiplied. This yields the following:
 
 Gain = R2/R1 = Vout/Vin
