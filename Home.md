@@ -42,6 +42,7 @@ Figure 2. Moderate gain inverting op amp circuit
 
 Figure 3. High-gain inverting op amp circuit
 
+<img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab-4/blob/main/IMG_3580.jpg?raw=true" width="500" height="350">
 
 * Build Figure 3. When building, just replace the 8.2 kΩ and 330 kΩ resistors with 1kΩ and 1.5 MΩ resistors, respectively. 
 * Set the FG to 10 mV and 2 kHz and connect it to the Vi. Use the oscilloscope to plot Vi in channel 1 and Vo in channel 2. 
