@@ -58,7 +58,7 @@ Table 1. Resistor and Capacitor Values
 | 22J | 1 nF | 1 nF |
 | 102 KCL | 100 nF | 101 nF |
 
-Image 1. Inverting Op Amp Circuit Graph
+Figure 4. Inverting Op Amp Circuit Graph
 
 <img src="https://github.com/user-attachments/assets/b9f5d8b5-0886-46b5-9046-d98dcd21d53f" width="500" height="300">
 
